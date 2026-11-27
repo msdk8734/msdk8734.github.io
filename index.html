@@ -344,6 +344,7 @@
     box-shadow: 0 16px 56px rgba(0,0,0,0.18);
     transform: translateY(-2px);
   }
+  .featured-card + .featured-card { margin-top: 16px; }
   .featured-card-body {
     padding: 40px 40px;
     display: flex;
@@ -409,6 +410,40 @@
     text-transform: uppercase;
   }
 
+  .featured-card.doctorates-feature { background: #35272b; }
+  .doctorates-feature .featured-kicker,
+  .doctorates-feature .featured-cta { color: #f4afb6; }
+  .doctorates-feature .featured-deck { color: #eadce0; }
+  .doctorates-feature [lang="ja"] { letter-spacing: 0; }
+  .doctorates-title-ja {
+    display: block;
+    margin-top: 8px;
+    font-family: 'IBM Plex Sans', sans-serif;
+    font-size: 15px;
+    font-weight: 500;
+    line-height: 1.5;
+  }
+  .doctorates-feature .featured-deck [lang="ja"] {
+    display: block;
+    margin-top: 6px;
+  }
+  .doctorates-feature .featured-card-viz {
+    background: #f8f6f1;
+    color: #57484b;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+    padding: clamp(24px, 4vw, 40px);
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 12px;
+  }
+  .doctorates-preview-number {
+    color: #a5323d;
+    font-family: 'DM Serif Display', Georgia, serif;
+    font-size: clamp(64px, 12vw, 120px);
+    line-height: 0.9;
+  }
+
   /* ── Gallery section label ── */
   .gallery-section-label {
     max-width: 960px;
@@ -463,9 +498,9 @@
 
 <div class="divider"><hr></div>
 
-<!-- Featured story -->
+<!-- Featured stories -->
 <div class="featured-section">
-  <p class="section-label">Featured Story</p>
+  <p class="section-label">Featured Stories</p>
   <a class="featured-card" href="stories/starbucks-japan/">
     <div class="featured-card-body">
       <p class="featured-kicker">Data Journalism · Japan</p>
@@ -531,6 +566,25 @@
         <circle cx="95" cy="292" r="2.5" fill="#00cc66" opacity="0.7"/>
       </svg>
       <div class="viz-label">2,108 stores · All Japan</div>
+    </div>
+  </a>
+  <a class="featured-card doctorates-feature" href="stories/us-doctorates/">
+    <div class="featured-card-body">
+      <p class="featured-kicker">Higher Education · 2025</p>
+      <h2 class="featured-title">
+        Who earns doctorates in the United States?
+        <span class="doctorates-title-ja" lang="ja">米国で博士号を取得するのは、どこの国の人たちか。</span>
+      </h2>
+      <p class="featured-deck">
+        Compare U.S. research doctorate recipients on temporary visas by citizenship.
+        <span lang="ja">米国で研究博士号を取得した一時滞在ビザ保有者を、国籍別に比較。</span>
+      </p>
+      <span class="featured-cta">Read the story</span>
+    </div>
+    <div class="featured-card-viz">
+      <span>Japan / <span lang="ja">日本</span></span>
+      <span class="doctorates-preview-number">112</span>
+      <span>recipients · 24th overall</span>
     </div>
   </a>
 </div>
